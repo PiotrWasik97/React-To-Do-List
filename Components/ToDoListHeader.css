@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
+
+.To-do-list-header{
+  background: linear-gradient(45deg, #6600ff, #cc00ff);
+  box-shadow: 2px 4px 30px #cc00ff;
+  display: flex;
+  justify-content: center;
+  margin-top: 100px;
+  width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 20px;
+  color: white;
+  font-size: 28px;
+  font-family: 'Orbitron', sans-serif; 
+  margin-bottom: 30px;
+  
+}
+
+@media (max-width:1600px) {
+  .To-do-list-header{
+    font-size: 24px;
+    width: 500px;
+    margin-top: 50px;
+  }
+}
+
+@media (max-width:640px) {
+  .To-do-list-header{
+    font-size: 18px;
+    width: 350px;
+    margin-top: 50px;
+  }
+}
+
+@media (max-width:400px) {
+  .To-do-list-header{
+    font-size: 16px;
+    width: 80vw;
+    margin-top: 50px;
+  }
+}

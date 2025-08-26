@@ -1,0 +1,394 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
+
+
+body, html {
+  margin: 0;
+  padding: 0;
+  background:#1a004d;
+  font-family: 'Orbitron', sans-serif;
+  color: white;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.app-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px 20px 100px;
+  box-sizing: border-box;
+  min-height: 100vh;
+  background-color:#1a004d;
+}
+
+.to-do-list-inputs {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+  margin-bottom: 50px;
+  background:#1a004d;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 20px rgba(144, 0, 255, 0.3);
+  width: 1300px;
+}
+
+.text-input{
+  width: 700px;
+}
+
+.text-input,
+.date-input,
+.time-input {
+  border-radius: 30px;
+  border: none;
+  padding: 10px 20px;
+  font-size: 18px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  outline: none;
+  backdrop-filter: blur(5px);
+  box-shadow: 0 0 10px rgba(255, 0, 255, 0.3);
+  margin-right: 30px;
+  margin-top: 30px;
+}
+
+.submit-button {
+  width: 150px;
+  border-radius: 30px;
+  border: none;
+  font-size: 18px;
+  background: linear-gradient(45deg, #6600ff, #cc00ff);
+  color: white;
+  cursor: pointer;
+  padding: 12px;
+  transition: 0.3s ease;
+  box-shadow: 0 0 10px #cc00ff;
+  
+}
+
+.submit-button:hover {
+  background: linear-gradient(45deg, #cc00ff, #6600ff);
+  box-shadow: 0 0 20px #cc00ff;
+}
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  max-width: 800px;
+  margin-bottom: 100px; 
+  align-items: center;
+  
+  
+}
+
+.task-item {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 1.2rem 2rem;
+  border-radius: 20px;
+  margin: 0.75rem 0;
+  width: 90%;
+  width: 900px;
+  font-size: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: start;
+  align-items: center;
+  word-break: break-word;
+  box-shadow: 0 0 15px rgba(255, 0, 255, 0.2);
+  position: relative;
+  transition: transform 0.2s ease;
+  margin-top: 30px;
+}
+
+.task-item:hover {
+  transform: scale(1.01);
+}
+
+.task-item span {
+ margin-right: 5px;
+}
+
+.delete-button {
+  position: absolute;
+  height: 40px;
+  width: 40px;
+  font-size: 20px;
+  background-color: #ff008c;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  box-shadow: 0 0 10px #ff008c;
+  transition: 0.3s ease;
+}
+
+.delete-button:hover {
+  background-color: #ff33a7;
+  box-shadow: 0 0 20px #ff33a7;
+}
+
+.complete-button, .return-button{
+  position: absolute;
+  height: 40px;
+  width: 80px;
+  font-size: 18px;
+  background: linear-gradient(45deg, #6600ff, #cc00ff);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  right: 80px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  box-shadow: 0 0 10px #cc00ff;
+  transition: 0.3s ease;
+}
+
+.complete-button:hover, .return-button:hover{
+  background-color: #cc00ff;
+  box-shadow: 0 0 20px #cc00ff;
+}
+
+h2{
+  margin-top: 50px;
+}
+
+.task-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.task-info{
+  width: 700px;
+  word-break: break-word;
+}
+
+@media (max-width: 1600px) {
+  .to-do-list-inputs {
+    width: 1000px;
+    
+  }
+  .text-input{
+    width: 500px;
+    margin-right: 20px;
+}
+  .date-input{
+    width: 135px;
+    margin-right: 20px;
+  }
+
+  .time-input{
+    width: 90px;
+    margin-right: 20px;
+}
+
+  .submit-button{
+    width: 90px;
+}
+
+.task-info{
+  width: 700px;
+  word-break: break-word;
+}
+}
+
+@media (max-width: 1200px){
+  .to-do-list-inputs {
+    width: 700px;
+    
+  }
+
+  .inputs-container{
+    display: flex;
+    width: 700px;
+    justify-content: center;
+    align-items: end;
+    flex-wrap: wrap;
+  }
+  .text-input{
+    width: 500px;
+    margin-right: 20px;
+}
+  .date-input{
+    width: 135px;
+    margin-right: 20px;
+  }
+
+  .time-input{
+    width: 90px;
+    margin-right: 20px;
+}
+
+  .submit-button{
+    width: 120px;
+    height: 50px;
+}
+
+.task-list{
+  display: flex;
+  justify-content: start;
+  align-items: start;
+}
+
+.task-item{
+  max-width: 600px;
+}
+
+.task-text{
+  max-width: 450px;
+}
+
+.task-info{
+  width: 450px;
+  word-break: break-word;
+}
+}
+
+
+
+@media (max-width: 840px){
+  .to-do-list-inputs {
+    max-width: 70vw;
+    
+  }
+
+  .inputs-container{
+    display: flex;
+    width: 70vw;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    
+  }
+  .text-input{
+    width: 500px;
+    margin-right: 20px;
+}
+  .date-input{
+    width: 135px;
+    margin-right: 20px;
+  }
+
+  .time-input{
+    width: 90px;
+    margin-right: 20px;
+}
+
+  .submit-button{
+    width: 120px;
+    height: 50px;
+}
+
+.task-list{
+  display: flex;
+  justify-content: start;
+  align-items: start;
+}
+
+.task-item{
+  max-width: 56vw;
+  font-size: 17px;
+ 
+}
+
+.task-text{
+  max-width: 30vw
+}
+
+
+.text-input,
+.date-input,
+.time-input {
+  margin: 15px;
+}
+
+.task-info{
+  width: 300px;
+  word-break: break-word;
+}
+}
+
+@media (max-width: 665px){
+ 
+
+  .inputs-container{
+    display: flex;
+    width: 70vw;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+.text-input,
+.date-input,
+.time-input {
+  margin: 15px;
+}
+
+.task-item{
+  font-size: 14px;
+  max-width: 51vw;
+  
+}
+
+
+
+.submit-button{
+  font-size: 14px;
+}
+
+.complete-button, .return-button{
+  right: 40px;
+  top: 50%;
+  width: 50px;
+  height: 25px;
+  font-size: 12px;
+  margin-bottom: 20px;
+}
+
+.delete-button{
+  right: 10px;
+  top: 50%;
+  font-size: 14px;
+  height: 25px;
+  width: 25px;
+  
+}
+
+.task-info{
+  width: 150px;
+  word-break: break-word;
+}
+
+}
+
+@media (max-width: 400px){
+  .task-text{
+  max-width: 100px;
+}
+
+.task-item{
+  font-size:12px
+}
+
+.task-info{
+  width: 125px;
+  word-break: break-word;
+}
+
+.complete-button, .return-button{
+  width: 42px;
+}
+}
+
